@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juan David Rivera | Portafolio</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="#sobre-mi">Sobre mi</a>
+            <a href="#social">Social</a>
+            <a href="#proyectos">Proyectos</a>
+            <a href="#habilidades">Habilidades</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="sobre-mi">
+            <div class="profile-info">
+                <img src="assets/img/mi-foto.jpg" alt="Foto de Juan David Rivera" class="profile-pic">
+                <h1>Juan David Rivera</h1>
+                <p>Soy un estudiante de 8vo semestre de ingenieria de sistemas de la Universidad Santiago de Cali empezando en el mundo de la programación, apasionado por el diseño web y el análisis de datos.</p>
+            </div>
+        </section>
+
+        <section id="social">
+            <h2>@ Social</h2>
+            <div class="social-links">
+                <a href="https://github.com/jdrivera00" class="social-btn">
+                    <img src="assets/img/github-icon.svg" alt="GitHub">
+                    Github
+                </a>
+            </div>
+        </section>
+
+        <section id="proyectos">
+            <h2>★ Proyectos</h2>
+            
+            <div class="proyecto-card">
+                <div class="proyecto-header">
+                    <div class="proyecto-title">
+                        <h3>App Restaurantes USC</h3>
+                    </div>
+                    <a href="https://github.com/jdrivera00/ProyectoCompMovil" class="proyecto-btn">
+                        Código
+                        <img src="assets/img/code-icon.svg" alt="Icono de código">
+                    </a>
+                </div>
+                <p>Creado con React, JavaScript y TypeScript. Es un MVP de una aplicación móvil para gestionar los pedidos de comida de manera eficiente en los restaurantes de la Universidad Santiago de Cali.</p>
+                <div class="tech-tags">
+                    <div class="tech-tag">
+                        <img src="assets/img/react-icon.svg" alt="React">
+                        <span>React</span>
+                    </div>
+                    <div class="tech-tag">
+                        <img src="assets/img/js-icon.svg" alt="JavaScript">
+                        <span>JavaScript</span>
+                    </div>
+                    <div class="tech-tag">
+                        <img src="assets/img/ts-icon.svg" alt="TypeScript">
+                        <span>TypeScript</span>
+                    </div>
+                </div>
+                <div class="proyecto-preview">
+                    <img src="assets/img/app-logo.png" alt="Previsualización de Restaurantes USC">
+                </div>
+            </div>
+            
+        </section>
+
+        <section id="habilidades">
+            <h2>Habilidades</h2>
+            
+            <div class="skills-category">
+                <h3>Front-End</h3>
+                <div class="skills-grid">
+                    <div class="skill-item">
+                        <img src="assets/img/html-icon.svg" alt="HTML">
+                        <span>HTML</span>
+                    </div>
+                    <div class="skill-item">
+                        <img src="assets/img/css-icon.svg" alt="CSS">
+                        <span>CSS</span>
+                    </div>
+                    <div class="skill-item">
+                        <img src="assets/img/js-icon.svg" alt="JavaScript">
+                        <span>JavaScript</span>
+                    </div>
+                    <div class="skill-item">
+                        <img src="assets/img/ts-icon.svg" alt="TypeScript">
+                        <span>TypeScript</span>
+                    </div>
+                    <div class="skill-item">
+                        <img src="assets/img/react-icon.svg" alt="ReactJS">
+                        <span>ReactJS</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="skills-category">
+                <h3>Programming Languages</h3>
+                <div class="skills-grid">
+                    <div class="skill-item">
+                        <img src="assets/img/python-icon.svg" alt="Python">
+                        <span>Python</span>
+                    </div>
+                    <div class="skill-item">
+                        <img src="assets/img/r-icon.svg" alt="R">
+                        <span>R</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="skills-category">
+                <h3>Databases</h3>
+                <div class="skills-grid">
+                    <div class="skill-item">
+                        <img src="assets/img/firebase-icon.svg" alt="Firebase">
+                        <span>Firebase</span>
+                    </div>
+                    <div class="skill-item">
+                        <img src="assets/img/mysql-icon.svg" alt="MySQL">
+                        <span>MySQL</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="skills-category">
+                <h3>Version Control</h3>
+                <div class="skills-grid">
+                    <div class="skill-item">
+                        <img src="assets/img/git-icon.svg" alt="Git">
+                        <span>Git</span>
+                    </div>
+                    <div class="skill-item">
+                        <img src="assets/img/github-icon.svg" alt="GitHub">
+                        <span>GitHub</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto">
+            <h2>✉️ Correo</h2>
+            <form class="contact-form">
+                <input type="email" value="Juandarivera00@gmail.com" readonly>
+                <button type="button" onclick="navigator.clipboard.writeText('Juandarivera00@gmail.com')">
+                    <img src="assets/img/copy-icon.svg" alt="Copiar">
+                </button>
+            </form>
+        </section>
+    </main>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
